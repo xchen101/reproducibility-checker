@@ -31,7 +31,11 @@ Thumbs.db
 
 # Cache
 .cache/
+.repro_cache/
 *.sqlite3
+
+# Claude Code
+.claude/
 
 # Testing
 .pytest_cache/

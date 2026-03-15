@@ -1,0 +1,306 @@
+{
+  "data": {
+    "work": {
+      "id": "https://doi.org/10.1038/s41586-025-08888-1",
+      "doi": "10.1038/s41586-025-08888-1",
+      "titles": [
+        {
+          "title": "Adversarial testing of global neuronal workspace and integrated information theory",
+          "titleType": null,
+          "lang": null
+        }
+      ],
+      "publicationYear": 2025,
+      "types": {
+        "resourceTypeGeneral": "JournalArticle",
+        "resourceType": "journal-article",
+        "schemaOrg": "ScholarlyArticle",
+        "citeproc": "article-journal",
+        "bibtex": "article",
+        "ris": "JOUR"
+      },
+      "descriptions": [
+        {
+          "description": "This paper presents an adversarial collaboration between proponents of global neuronal workspace theory and integrated information theory, two leading scientific theories of consciousness.",
+          "descriptionType": "Abstract",
+          "lang": null
+        }
+      ],
+      "creators": [
+        {
+          "id": "https://orcid.org/0000-0001-7537-7572",
+          "name": "Melloni, Lucia",
+          "givenName": "Lucia",
+          "familyName": "Melloni",
+          "affiliation": [
+            {
+              "id": "https://ror.org/04akg6b09",
+              "name": "Max Planck Institute for Empirical Aesthetics"
+            }
+          ]
+        },
+        {
+          "id": "https://orcid.org/0000-0002-9928-8649",
+          "name": "Mudrik, Liad",
+          "givenName": "Liad",
+          "familyName": "Mudrik",
+          "affiliation": [
+            {
+              "id": "https://ror.org/04mhzgx49",
+              "name": "Tel Aviv University"
+            }
+          ]
+        },
+        {
+          "id": "https://orcid.org/0000-0002-5968-3103",
+          "name": "Tononi, Giulio",
+          "givenName": "Giulio",
+          "familyName": "Tononi",
+          "affiliation": [
+            {
+              "id": "https://ror.org/01y2jtd41",
+              "name": "University of Wisconsin-Madison"
+            }
+          ]
+        }
+      ],
+      "publisher": {
+        "name": "Springer Nature"
+      },
+      "container": {
+        "identifier": "0028-0836",
+        "identifierType": "ISSN",
+        "title": "Nature",
+        "volume": "639",
+        "issue": "8053",
+        "firstPage": "65",
+        "lastPage": "76"
+      },
+      "rights": [
+        {
+          "rights": "Creative Commons Attribution 4.0 International",
+          "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+          "schemaOrg": "CreativeWork",
+          "rightsIdentifier": "cc-by-4.0",
+          "rightsIdentifierScheme": "SPDX"
+        }
+      ],
+      "fundingReferences": [
+        {
+          "funderName": "European Research Council",
+          "funderIdentifier": "https://doi.org/10.13039/501100000781",
+          "funderIdentifierType": "Crossref Funder ID",
+          "awardNumber": "ERC-2019-SYG-CONSCIOUS",
+          "awardTitle": null
+        }
+      ],
+      "software": {
+        "nodes": [
+          {
+            "id": "https://doi.org/10.5281/zenodo.14024879",
+            "doi": "10.5281/zenodo.14024879",
+            "titles": [
+              {
+                "title": "Cogitate Analysis Pipeline v2.0",
+                "titleType": null,
+                "lang": null
+              }
+            ],
+            "publicationYear": 2024,
+            "types": {
+              "resourceTypeGeneral": "Software",
+              "resourceType": "software"
+            },
+            "creators": [
+              {
+                "id": "https://orcid.org/0000-0001-7537-7572",
+                "name": "Melloni, Lucia",
+                "givenName": "Lucia",
+                "familyName": "Melloni"
+              }
+            ],
+            "publisher": {
+              "name": "Zenodo"
+            },
+            "rights": [
+              {
+                "rightsIdentifier": "mit",
+                "rightsUri": "https://opensource.org/licenses/MIT"
+              }
+            ]
+          },
+          {
+            "id": "https://doi.org/10.5281/zenodo.14024880",
+            "doi": "10.5281/zenodo.14024880",
+            "titles": [
+              {
+                "title": "Cogitate Analysis Pipeline v2.1",
+                "titleType": null,
+                "lang": null
+              }
+            ],
+            "publicationYear": 2025,
+            "types": {
+              "resourceTypeGeneral": "Software",
+              "resourceType": "software"
+            },
+            "creators": [
+              {
+                "id": "https://orcid.org/0000-0001-7537-7572",
+                "name": "Melloni, Lucia",
+                "givenName": "Lucia",
+                "familyName": "Melloni"
+              }
+            ],
+            "publisher": {
+              "name": "Zenodo"
+            },
+            "rights": [
+              {
+                "rightsIdentifier": "mit",
+                "rightsUri": "https://opensource.org/licenses/MIT"
+              }
+            ]
+          },
+          {
+            "id": "https://doi.org/10.5281/zenodo.7890123",
+            "doi": "10.5281/zenodo.7890123",
+            "titles": [
+              {
+                "title": "Cogitate EEG Processing v1.0",
+                "titleType": null,
+                "lang": null
+              }
+            ],
+            "publicationYear": 2024,
+            "types": {
+              "resourceTypeGeneral": "Software",
+              "resourceType": "software"
+            },
+            "creators": [
+              {
+                "id": "https://orcid.org/0000-0002-9928-8649",
+                "name": "Mudrik, Liad",
+                "givenName": "Liad",
+                "familyName": "Mudrik"
+              }
+            ],
+            "publisher": {
+              "name": "Zenodo"
+            },
+            "rights": [
+              {
+                "rightsIdentifier": "gpl-3.0",
+                "rightsUri": "https://www.gnu.org/licenses/gpl-3.0.html"
+              }
+            ]
+          }
+        ]
+      },
+      "datasets": {
+        "nodes": [
+          {
+            "id": "https://doi.org/10.5281/zenodo.6543210",
+            "doi": "10.5281/zenodo.6543210",
+            "titles": [
+              {
+                "title": "Cogitate experiment data",
+                "titleType": null,
+                "lang": null
+              }
+            ],
+            "publicationYear": 2024,
+            "types": {
+              "resourceTypeGeneral": "Dataset",
+              "resourceType": "dataset"
+            },
+            "creators": [
+              {
+                "id": "https://orcid.org/0000-0001-7537-7572",
+                "name": "Melloni, Lucia",
+                "givenName": "Lucia",
+                "familyName": "Melloni"
+              },
+              {
+                "id": "https://orcid.org/0000-0002-9928-8649",
+                "name": "Mudrik, Liad",
+                "givenName": "Liad",
+                "familyName": "Mudrik"
+              }
+            ],
+            "publisher": {
+              "name": "Zenodo"
+            },
+            "rights": [
+              {
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode"
+              }
+            ]
+          }
+        ]
+      },
+      "references": {
+        "nodes": [
+          {
+            "id": "https://doi.org/10.1038/nature09802",
+            "doi": "10.1038/nature09802",
+            "titles": [
+              {
+                "title": "Signatures of consciousness",
+                "titleType": null,
+                "lang": null
+              }
+            ],
+            "publicationYear": 2011,
+            "types": {
+              "resourceTypeGeneral": "JournalArticle",
+              "resourceType": "journal-article"
+            },
+            "creators": [
+              {
+                "name": "Dehaene, Stanislas",
+                "givenName": "Stanislas",
+                "familyName": "Dehaene"
+              }
+            ],
+            "publisher": {
+              "name": "Springer Nature"
+            }
+          }
+        ]
+      },
+      "citations": {
+        "nodes": [
+          {
+            "id": "https://doi.org/10.17605/OSF.IO/92TBG",
+            "doi": "10.17605/OSF.IO/92TBG",
+            "titles": [
+              {
+                "title": "Cogitate - preregistration v4",
+                "titleType": null,
+                "lang": null
+              }
+            ],
+            "publicationYear": 2020,
+            "types": {
+              "resourceTypeGeneral": "Text",
+              "resourceType": "preregistration"
+            },
+            "creators": [
+              {
+                "id": "https://orcid.org/0000-0001-7537-7572",
+                "name": "Melloni, Lucia",
+                "givenName": "Lucia",
+                "familyName": "Melloni"
+              }
+            ],
+            "publisher": {
+              "name": "OSF"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
